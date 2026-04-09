@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+  <meta name="theme-color" content="#0b0b0e"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <title>Gen Z Translator 🔥</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="app-header">
+  <div class="header-inner app-wrap">
+    <span class="app-logo">🔥</span>
+    <h1 class="app-title">Gen Z Translator</h1>
+    <button class="icon-btn" id="historyBtn" aria-label="Open history">📋</button>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main class="app-wrap main-content" id="main">
+
+  <!-- Direction toggle -->
+  <div class="dir-row">
+    <span class="dir-label on" id="lblNorm">Normal</span>
+    <button class="tog-btn" id="dirToggle" aria-label="Flip direction">
+      <span class="tog-track" id="togTrack"><span class="tog-thumb"></span></span>
+    </button>
+    <span class="dir-label" id="lblGenz">Gen Z</span>
+    <span class="dir-arrow" id="dirArrow">➡️</span>
+  </div>
+
+  <!-- Mode chips -->
+  <div class="mode-row" role="group" aria-label="Translation mode">
+    <button class="chip on" data-mode="chill">Chill 😌</button>
+    <button class="chip" data-mode="savage">Savage 😤</button>
+    <button class="chip" data-mode="brainrot">Brainrot 🤪</button>
+    <button class="chip" data-mode="npc">NPC 🤖</button>
+    <button class="chip" data-mode="romantic">Romantic 💀</button>
+  </div>
+
+  <!-- Input -->
+  <div class="input-block">
+    <textarea id="inputText" class="txt-input"
+      placeholder="Type something fr fr…"
+      rows="4" maxlength="500"
+      aria-label="Text to translate"></textarea>
+    <div class="input-foot">
+      <span class="char-c" id="charCount">0 / 500</span>
+      <button class="clear-btn" id="clearBtn">✕ Clear</button>
+    </div>
+  </div>
+
+  <!-- Buttons -->
+  <div class="action-row">
+    <button class="btn-primary" id="translateBtn">
+      <span class="btn-ico">⚡</span>Translate
+    </button>
+    <button class="btn-secondary" id="surpriseBtn">
+      <span class="btn-ico">🎲</span>Surprise Me
+    </button>
+  </div>
+
+  <!-- Results -->
+  <section class="results-sec" id="resultsSec" aria-live="polite">
+    <div class="results-head" id="resultsHead" style="display:none">
+      <span class="results-title">Results 🔥</span>
+      <button class="copy-all-btn" id="copyAllBtn">📋 Copy All</button>
+    </div>
+    <div id="resultsList"></div>
+  </section>
+
+</main>
+
+<!-- HISTORY PANEL -->
+<aside class="h-panel" id="hPanel" aria-label="History">
+  <div class="panel-top">
+    <h2>History 📜</h2>
+    <button class="icon-btn" id="hCloseBtn" aria-label="Close">✕</button>
+  </div>
+  <div class="h-list" id="hList"></div>
+  <button class="clr-hist-btn" id="clrHistBtn">🗑️ Clear History</button>
+</aside>
+<div class="overlay" id="overlay"></div>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
